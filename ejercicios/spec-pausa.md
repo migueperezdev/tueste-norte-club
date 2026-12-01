@@ -53,11 +53,13 @@ suscripción conservando su cuenta, su plan y su historial.
     "No tienes ninguna suscripción" y no presenta botones de gestión.
 
 11. El servidor valida las operaciones:
+
     - Sin sesión: error 401.
     - Suscripción inexistente o perteneciente a otra cuenta: error 404.
     - Operación o identificador con formato inválido: error 400.
     - Operación incompatible con el estado actual: error 409.
     - Fallo al guardar: error 500 con un mensaje comprensible.
+
     Una operación válida devuelve 200 después de guardar el cambio.
 
 12. Los cambios persisten al recargar la página y al cerrar y volver
@@ -123,3 +125,17 @@ suscripción conservando su cuenta, su plan y su historial.
 - Integrar pasarelas de pago o sistemas de transporte.
 - Crear un sistema de generación automática de pedidos.
 - Enviar notificaciones por correo electrónico.
+
+## Parte B — Revisión cruzada
+
+### Nota sobre el intercambio
+
+Al preparar la entrega se ha solicitado el intercambio de specs a los
+compañeros, pero todavía no se ha recibido una spec para revisar.
+
+El profesor ha autorizado entregar la práctica sin completar esta
+parte si no se consigue un compañero para el intercambio antes de la
+entrega.
+
+Si se recibe una spec a tiempo, se incorporarán aquí las respuestas a las
+tres preguntas del ejercicio y se identificará al autor de la spec revisada.
